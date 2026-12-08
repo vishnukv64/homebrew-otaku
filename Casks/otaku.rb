@@ -1,14 +1,14 @@
 cask "otaku" do
-  version "1.2.0"
+  version "2.0.0"
 
   on_arm do
-    sha256 "f9d730eb3bc9cdb132efa85d5c602729b2beb7185a458def3849e513bbe1fe87"
+    sha256 "21f59b431a78dbb9b660587d95cfd63d674b744991ab5c4d51a51c223bea834f"
     url "https://github.com/vishnukv64/otaku/releases/download/v#{version}/otaku_#{version}_aarch64.dmg",
         verified: "github.com/vishnukv64/otaku/"
   end
 
   on_intel do
-    sha256 "b0d5746d5eb2d523150e14382d90b751dd562a91bcfc3a46f81a73079be2930d"
+    sha256 "5bb58817a975b9bd467b25fdf6d660d9125bf10dcaea62659f8c32de3eb8a4de"
     url "https://github.com/vishnukv64/otaku/releases/download/v#{version}/otaku_#{version}_x64.dmg",
         verified: "github.com/vishnukv64/otaku/"
   end
